@@ -2,4 +2,4 @@ The object [AutoPlayer](https://github.com/NetanelAlbert/OopEx3-Map-Game/blob/ma
 
 It runs on a sepperated thred so the gui & server functions will not slow it down.
 
-To use it you just nedd to construct one, start the game, and then call the start() function of it.
+To use it you just need to **construct** one, start the game, and then call the **start()** function of it.
